@@ -16,11 +16,14 @@ Program Studi Teknologi Informasi – Universitas Muhammadiyah Yogyakarta
 
 ## 📌 Deskripsi Singkat
 
-**Atelier** adalah aplikasi Android untuk membantu desainer dan butik mengelola pesanan busana custom yang selama ini masih dicatat secara manual. Aplikasi ini menyimpan data klien beserta ukuran badannya, katalog desain, stok bahan, dan pesanan, sekaligus memantau status pengerjaan pesanan (**Menunggu → Dikerjakan → Selesai → Diambil**).
+**Atelier** adalah aplikasi Android untuk membantu desainer dan butik mengelola pesanan busana custom yang selama ini masih dicatat secara manual. Atelier mencatat pesanan beserta data klien dan riwayat ukuran badannya, katalog desain, stok bahan beserta riwayat penggunaannya, invoice, feedback pengerjaan, serta progres produksi:
 
-Aplikasi memiliki dua peran pengguna:
-- **Owner** – pemilik butik/desainer, memiliki akses penuh.
-- **Staff** – penjahit, hanya dapat melihat katalog dan mengerjakan pesanan yang ditugaskan kepadanya.
+**Desain → Potong Kain → Jahit → Fitting → Selesai**
+
+Aplikasi memiliki tiga peran pengguna:
+- **Super Admin** – pengelola tertinggi. Dapat memakai seluruh fitur, mendaftarkan dan mengelola akun, serta melihat laporan pendapatan.
+- **Staff** – pegawai operasional. Mengelola pesanan, katalog desain, bahan, invoice, feedback, dan progres pesanan.
+- **Desainer** – perancang busana. Hanya dapat melihat dan memantau pesanan, progres, feedback, dan katalog desain.
 
 ---
 
@@ -30,16 +33,21 @@ Dokumen *Software Requirement Specification* (SRS) menjadi acuan pengembangan ap
 
 | Dokumen | Versi | File |
 |---|---|---|
-| SRS Bahasa Indonesia | 1.2 | [PDF](docs/SRS_Atelier_Bahasa_Indonesia.pdf) · [DOCX](docs/SRS_Atelier_Bahasa_Indonesia.docx) |
-| SRS English | 1.2 | [PDF](docs/SRS_Atelier_English.pdf) · [DOCX](docs/SRS_Atelier_English.docx) |
+| SRS Atelier (terbaru) | 2.0 | [PDF](docs/Atelier_SRS_0029_v2.0_final.pdf) |
+
+Semua versi SRS sebelumnya dapat dilihat di folder [`docs`](docs).
 
 **Riwayat revisi SRS:**
 
 | Versi | Tanggal | Keterangan |
 |---|---|---|
 | 1.0 | 19/11/2026 | Versi awal SRS Atelier |
-| 1.1 | 22/11/2026 | Penyederhanaan cakupan dan dokumen; database diganti PostgreSQL |
-| 1.2 | 22/11/2026 | Penetapan backend Node.js + Express.js dan Supabase; pelengkapan lembar pengesahan |
+| 1.1 | 22/11/2026 | Penyederhanaan cakupan dan dokumen |
+| 1.2 | 22/11/2026 | Penetapan backend Node.js + Express.js; pelengkapan lembar pengesahan |
+| 1.3 | 26/11/2026 | Penambahan diagram UML, ERD, dan kamus data |
+| 1.4 | 28/11/2026 | Versi sebelum perbaikan hasil pemeriksaan kesesuaian SRS |
+| 1.5 | 04/12/2026 | Perbaikan hasil pemeriksaan: menambah gambar arsitektur; memperbaiki activity diagram, use case diagram, dan ERD; menambah urutan stimulus/respons, versi komponen, akronim, dan referensi |
+| 2.0 | 04/12/2026 | Perombakan menyeluruh: tiga peran (Super Admin, Staff, Desainer); registrasi akun oleh Super Admin; logout di halaman Profil; fitur feedback, invoice, dan riwayat penggunaan bahan; use case dengan include/extend dan skenario; ERD, RAT, dan kamus data dengan kolom Constraint; semua diagram diperbarui |
 
 ---
 
@@ -47,14 +55,15 @@ Dokumen *Software Requirement Specification* (SRS) menjadi acuan pengembangan ap
 
 | Bagian | Teknologi |
 |---|---|
-| Aplikasi Mobile | Kotlin, Jetpack Compose, Material 3 |
+| Aplikasi Mobile | Kotlin 2.0+, Jetpack Compose (BOM 2025.x), Material 3 |
 | Arsitektur | MVVM (ViewModel + StateFlow + Repository) |
-| Navigasi | Navigation Compose |
-| Koneksi API | Retrofit + OkHttp |
-| Penyimpanan Lokal | DataStore (token), Internal Storage (foto sketsa) |
-| Backend | Node.js + Express.js (REST API, JWT, bcrypt) |
-| Database | PostgreSQL (Supabase), dikelola dengan pgAdmin |
-| Tools | Android Studio, GitHub, Postman |
+| Navigasi | Navigation Compose 2.8 |
+| Koneksi API | Retrofit 2.11 + OkHttp 4.12 |
+| Penyimpanan Lokal | DataStore (token & peran), Internal Storage (foto sketsa, foto referensi, PDF invoice, CSV laporan) |
+| Pembuatan PDF | PdfDocument (Android SDK) |
+| Backend | Node.js 20 LTS + Express.js 4.21 (jsonwebtoken, bcrypt, mysql2) |
+| Database | MySQL 8.0, dikelola dengan MySQL Workbench |
+| Tools | Android Studio, Visual Studio Code, GitHub, Postman |
 
 ---
 
@@ -64,14 +73,19 @@ Keterangan: ⬜ Belum · 🔄 Dikerjakan · ✅ Selesai
 
 | No | Fitur | Peran | Status |
 |---|---|---|---|
-| F1 | Autentikasi (Register, Login, JWT Access & Refresh Token, Logout) | Semua | ⬜ Belum |
-| F2 | Otorisasi berbasis peran (Owner & Staff) | Semua | ⬜ Belum |
-| F3 | Beranda (ringkasan pesanan) | Owner, Staff | ⬜ Belum |
-| F4 | CRUDS Klien | Owner | ⬜ Belum |
-| F5 | CRUDS Ukuran Badan | Owner | ⬜ Belum |
-| F6 | CRUDS Katalog Desain + simpan & baca foto lokal | Owner (Staff: lihat) | ⬜ Belum |
-| F7 | CRUDS Bahan | Owner | ⬜ Belum |
-| F8 | CRUDS Pesanan + ubah status | Owner, Staff | ⬜ Belum |
+| F1 | Autentikasi (Login, pembaruan sesi dengan refresh token, Logout di halaman Profil) | Semua | ⬜ Belum |
+| F2 | Registrasi dan Manajemen Akun (CRUDS akun) | Super Admin | ⬜ Belum |
+| F3 | Otorisasi tiga peran (Super Admin, Staff, Desainer) | Semua | ⬜ Belum |
+| F4 | Beranda (ringkasan sesuai peran) | Semua | ⬜ Belum |
+| F5 | CRUDS Pesanan + data klien, ukuran badan, dan foto referensi | Staff, Super Admin | ⬜ Belum |
+| F6 | Pemantauan pesanan, progres, dan feedback | Desainer | ⬜ Belum |
+| F7 | Progres Produksi (Desain → Potong Kain → Jahit → Fitting → Selesai) | Staff, Super Admin | ⬜ Belum |
+| F8 | CRUDS Feedback pesanan | Staff, Super Admin | ⬜ Belum |
+| F9 | CRUDS Katalog Desain + simpan & baca foto sketsa lokal | Staff, Super Admin (Desainer: lihat) | ⬜ Belum |
+| F10 | CRUDS Bahan + pengurangan stok otomatis | Staff, Super Admin | ⬜ Belum |
+| F11 | Riwayat Penggunaan Bahan | Staff, Super Admin | ⬜ Belum |
+| F12 | CRUDS Invoice + ekspor PDF | Staff, Super Admin | ⬜ Belum |
+| F13 | Laporan Pendapatan + ekspor CSV | Super Admin | ⬜ Belum |
 
 ---
 
@@ -80,7 +94,8 @@ Keterangan: ⬜ Belum · 🔄 Dikerjakan · ✅ Selesai
 | Tahap | Periode | Status |
 |---|---|---|
 | Penentuan Tema & Judul | 5 – 13 November 2026 | ✅ Selesai (judul dikumpulkan 13 November 2026) |
-| Penyusunan SRS | 12 – 28 November 2026 | 🔄 Berjalan (SRS v1.2 selesai 22 November 2026) |
+| Penyusunan SRS | 12 – 28 November 2026 | ✅ Selesai (SRS v1.4 dikumpulkan 28 November 2026) |
+| Perbaikan SRS hasil pemeriksaan | 4 Desember 2026 | ✅ Selesai (SRS v2.0) |
 | Pengembangan Aplikasi | *menyusul* | ⬜ Belum |
 
 ---
@@ -97,24 +112,30 @@ Keterangan: ⬜ Belum · 🔄 Dikerjakan · ✅ Selesai
 - ✅ Memasuki tahap penyusunan SRS (dibuka 12 November).
 
 ### Minggu 3 (19 – 25 November 2026) – Penyusunan & Revisi SRS
-- ✅ Menyusun SRS v1.0 dalam Bahasa Indonesia dan Inggris sesuai template (19 November).
-- ✅ Revisi SRS v1.1: menyederhanakan cakupan fitur dan mengganti database ke PostgreSQL (22 November).
-- ✅ Revisi SRS v1.2: menetapkan backend Node.js + Express.js dengan Supabase dan melengkapi lembar pengesahan (22 November).
+- ✅ Menyusun SRS v1.0 sesuai template (19 November).
+- ✅ Revisi SRS v1.1: menyederhanakan cakupan fitur dan dokumen (22 November).
+- ✅ Revisi SRS v1.2: menetapkan backend Node.js + Express.js dan melengkapi lembar pengesahan (22 November).
 - ✅ Membuat repository GitHub dan README progress (22 November).
 
-### Minggu 4 (26 November – 2 Desember 2026)
-- ⬜ Finalisasi SRS paling lambat 28 November 2026.
+### Minggu 4 (26 November – 2 Desember 2026) – Melengkapi SRS
+- ✅ Revisi SRS v1.3: menambahkan diagram UML, ERD, dan kamus data (26 November).
+- ✅ Menyelesaikan SRS v1.4 dan mengunggahnya ke repository (28 – 29 November).
+
+### Minggu 5 (3 – 9 Desember 2026) – Perbaikan SRS Hasil Pemeriksaan
+- ✅ Revisi SRS v1.5: memperbaiki hasil pemeriksaan kesesuaian SRS, antara lain gambar arsitektur, activity diagram, use case diagram, ERD, urutan stimulus/respons, versi komponen, akronim, dan referensi (4 Desember).
+- ✅ Revisi SRS v2.0: perombakan menyeluruh menjadi tiga peran (Super Admin, Staff, Desainer), registrasi akun oleh Super Admin, serta penambahan fitur feedback, invoice, riwayat penggunaan bahan, dan laporan pendapatan (4 Desember).
+- ✅ Mengunggah SRS v2.0 ke repository dan memperbarui README (6 Desember).
 - ⬜ *(progress lainnya diisi minggu depan)*
 
 ---
 
-## 📁 Struktur Repository saat ini
+## 📁 Struktur Repository Saat Ini
 
 ```
 0029_Atelier/
 ├── app/                 # Source code aplikasi Android (Kotlin + Jetpack Compose)
 ├── gradle/              # Konfigurasi Gradle
-├── docs/                # Dokumen SRS (PDF & DOCX)
+├── docs/                # Dokumen SRS
 ├── build.gradle.kts
 ├── settings.gradle.kts
 └── README.md
