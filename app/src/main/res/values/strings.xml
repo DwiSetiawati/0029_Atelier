@@ -330,4 +330,17 @@
     <string name="invoice_msg_diperbarui">Invoice diperbarui</string>
     <string name="invoice_belum_ada">Pesanan ini belum memiliki invoice</string>
 
+    <!-- ===================== 3.14 Laporan Pendapatan ===================== -->
+    <string name="laporan_judul">Laporan Pendapatan</string>
+    <string name="laporan_pilih_bulan">Pilih bulan</string>
+    <string name="laporan_total_pendapatan">Total pendapatan</string>
+    <string name="laporan_jumlah_invoice">Jumlah invoice lunas</string>
+    <string name="laporan_daftar_invoice">Daftar invoice lunas</string>
+    <string name="laporan_ekspor">Ekspor</string>
+    <string name="laporan_ekspor_csv">Ekspor CSV</string>
+    <string name="laporan_daftar_file">Daftar file laporan</string>
+    <string name="laporan_data_kosong">Tidak ada invoice lunas pada bulan ini</string>
+    <string name="laporan_file_kosong">Belum ada file laporan yang diekspor</string>
+    <string name="laporan_pendapatan_nol">Rp0</string>
+
 </resources>
