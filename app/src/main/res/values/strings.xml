@@ -267,4 +267,26 @@
     <string name="desain_error_harga">Harga tidak boleh kurang dari 0</string>
     <string name="desain_error_hapus">Gagal: desain dipakai pada pesanan</string>
 
+    <!-- ===================== 3.11 Bahan ===================== -->
+    <string name="bahan_judul">Bahan</string>
+    <string name="bahan_detail">Detail Bahan</string>
+    <string name="bahan_form_tambah">Tambah Bahan</string>
+    <string name="bahan_form_ubah">Ubah Bahan</string>
+    <string name="bahan_nama">Nama bahan</string>
+    <string name="bahan_jenis">Jenis kain</string>
+    <string name="bahan_jenis_hint">Contoh: Katun, Satin, Brokat</string>
+    <string name="bahan_warna">Warna</string>
+    <string name="bahan_stok_awal">Stok awal (meter)</string>
+    <string name="bahan_stok">Stok (meter)</string>
+    <string name="bahan_harga_per_meter">Harga per meter (Rp)</string>
+    <string name="bahan_cari_hint">Cari nama atau warna bahan</string>
+    <string name="bahan_stok_menipis">Stok menipis</string>
+    <string name="bahan_riwayat_penggunaan">Riwayat Penggunaan</string>
+    <string name="bahan_error_nama_wajib">Nama bahan wajib diisi</string>
+    <string name="bahan_error_jenis_wajib">Jenis kain wajib diisi</string>
+    <string name="bahan_error_warna_wajib">Warna wajib diisi</string>
+    <string name="bahan_error_stok">Stok tidak boleh kurang dari 0</string>
+    <string name="bahan_error_harga">Harga per meter tidak boleh kurang dari 0</string>
+    <string name="bahan_error_hapus">Gagal: bahan sudah pernah dipakai</string>
+
 </resources>
