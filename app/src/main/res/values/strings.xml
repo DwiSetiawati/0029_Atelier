@@ -214,4 +214,13 @@
     <string name="pesanan_msg_tersimpan">Pesanan tersimpan</string>
     <string name="pesanan_msg_diperbarui">Pesanan diperbarui</string>
 
+    <!-- ===================== 3.8 Progres ===================== -->
+    <string name="progres_majukan">Majukan</string>
+    <string name="progres_majukan_ke">Majukan ke %1$s</string>
+    <string name="progres_catatan">Catatan</string>
+    <string name="dialog_majukan_judul">Majukan tahap</string>
+    <string name="dialog_majukan_pesan">Yakin memajukan pesanan dari tahap %1$s ke %2$s?</string>
+    <string name="progres_msg_diperbarui">Progres diperbarui</string>
+    <string name="progres_sudah_selesai">Pesanan sudah selesai</string>
+
 </resources>
