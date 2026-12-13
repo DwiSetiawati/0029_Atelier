@@ -298,4 +298,36 @@
     <string name="riwayat_bahan_jumlah">Jumlah</string>
     <string name="riwayat_bahan_keterangan">Keterangan</string>
 
+    <!-- ===================== 3.13 Invoice ===================== -->
+    <string name="invoice_judul">Invoice</string>
+    <string name="invoice_detail">Detail Invoice</string>
+    <string name="invoice_buat">Buat Invoice</string>
+    <string name="invoice_form_ubah">Ubah Status Pembayaran</string>
+    <string name="invoice_nomor">Nomor invoice</string>
+    <string name="invoice_tanggal">Tanggal invoice</string>
+    <string name="invoice_kode_pesanan">Kode pesanan</string>
+    <string name="invoice_nama_klien">Nama klien</string>
+    <string name="invoice_total">Total</string>
+    <string name="invoice_dp">DP</string>
+    <string name="invoice_sisa_bayar">Sisa bayar</string>
+    <string name="invoice_status">Status</string>
+    <string name="invoice_metode_bayar">Metode bayar</string>
+    <string name="invoice_tanggal_lunas">Tanggal lunas</string>
+    <string name="invoice_cari_hint">Cari nomor invoice atau kode pesanan</string>
+    <string name="invoice_filter_status">Filter status</string>
+    <string name="invoice_status_belum_lunas">Belum Lunas</string>
+    <string name="invoice_status_lunas">Lunas</string>
+    <string name="invoice_metode_tunai">Tunai</string>
+    <string name="invoice_metode_transfer">Transfer</string>
+    <string name="invoice_ekspor_pdf">Ekspor PDF</string>
+    <string name="invoice_buka_pdf">Buka PDF</string>
+    <string name="invoice_pdf_judul">INVOICE</string>
+    <string name="invoice_error_sudah_ada">Gagal: invoice sudah ada</string>
+    <string name="invoice_error_tanggal_lunas_wajib">Tanggal lunas wajib diisi jika status Lunas</string>
+    <string name="invoice_error_tanggal_lunas">Tanggal lunas tidak boleh sebelum tanggal invoice</string>
+    <string name="invoice_error_metode_wajib">Metode bayar wajib dipilih jika status Lunas</string>
+    <string name="invoice_error_hapus">Gagal: invoice sudah lunas</string>
+    <string name="invoice_msg_diperbarui">Invoice diperbarui</string>
+    <string name="invoice_belum_ada">Pesanan ini belum memiliki invoice</string>
+
 </resources>
