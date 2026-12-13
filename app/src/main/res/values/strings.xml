@@ -134,4 +134,18 @@
     <string name="akun_error_hapus">Gagal: akun tidak dapat dihapus</string>
     <string name="akun_msg_terdaftar">Akun terdaftar</string>
 
+    <!-- ===================== 3.5 Beranda ===================== -->
+    <string name="beranda_judul">Beranda</string>
+    <string name="beranda_sapaan">Halo, %1$s</string>
+    <string name="beranda_pesanan_aktif">Pesanan Aktif</string>
+    <string name="beranda_tenggat_dekat">Tenggat ≤ 3 Hari</string>
+    <string name="beranda_pendapatan_bulan_ini">Pendapatan Bulan Ini</string>
+    <string name="beranda_stok_menipis">Stok Bahan Menipis</string>
+    <string name="beranda_jumlah_akun">Jumlah Akun per Peran</string>
+    <string name="beranda_invoice_belum_lunas">Invoice Belum Lunas</string>
+    <string name="beranda_pesanan_per_tahap">Pesanan per Tahap</string>
+    <string name="beranda_feedback_terbaru">Feedback Terbaru</string>
+    <string name="beranda_pesanan_urut_tenggat">Pesanan Aktif (Tenggat Terdekat)</string>
+    <string name="beranda_tidak_ada_stok_menipis">Semua stok bahan aman</string>
+
 </resources>
