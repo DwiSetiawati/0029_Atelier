@@ -343,4 +343,16 @@
     <string name="laporan_file_kosong">Belum ada file laporan yang diekspor</string>
     <string name="laporan_pendapatan_nol">Rp0</string>
 
+    <!-- ===================== Content description (aksesibilitas) ===================== -->
+    <string name="cd_logo">Logo Atelier</string>
+    <string name="cd_foto_sketsa">Foto sketsa desain</string>
+    <string name="cd_foto_referensi">Foto referensi klien</string>
+    <string name="cd_placeholder">Gambar tidak tersedia</string>
+    <string name="cd_kembali">Kembali</string>
+    <string name="cd_tambah">Tambah data</string>
+    <string name="cd_hapus">Hapus</string>
+    <string name="cd_ubah">Ubah</string>
+    <string name="cd_cari">Cari</string>
+    <string name="cd_filter">Filter</string>
+    <string name="cd_pilih_tanggal">Pilih tanggal</string>
 </resources>
