@@ -289,4 +289,13 @@
     <string name="bahan_error_harga">Harga per meter tidak boleh kurang dari 0</string>
     <string name="bahan_error_hapus">Gagal: bahan sudah pernah dipakai</string>
 
+    <!-- ===================== 3.12 Riwayat Penggunaan Bahan ===================== -->
+    <string name="riwayat_bahan_judul">Riwayat Penggunaan Bahan</string>
+    <string name="riwayat_bahan_cari_hint">Cari kode pesanan</string>
+    <string name="riwayat_bahan_filter_jenis">Filter jenis</string>
+    <string name="riwayat_bahan_jenis_pemakaian">Pemakaian</string>
+    <string name="riwayat_bahan_jenis_pengembalian">Pengembalian</string>
+    <string name="riwayat_bahan_jumlah">Jumlah</string>
+    <string name="riwayat_bahan_keterangan">Keterangan</string>
+
 </resources>
