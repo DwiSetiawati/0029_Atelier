@@ -87,4 +87,17 @@
     <string name="nav_laporan">Laporan</string>
     <string name="nav_profil">Profil</string>
 
+    <!-- ===================== 3.1 Login ===================== -->
+    <string name="login_judul">Masuk ke Atelier</string>
+    <string name="login_subjudul">Gunakan akun yang didaftarkan oleh Super Admin</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_tampilkan_password">Tampilkan password</string>
+    <string name="login_sembunyikan_password">Sembunyikan password</string>
+    <string name="login_masuk">Masuk</string>
+    <string name="login_error_email_wajib">Email wajib diisi</string>
+    <string name="login_error_email_format">Format email tidak valid</string>
+    <string name="login_error_password_wajib">Password wajib diisi</string>
+    <string name="login_error_gagal">Email atau password salah</string>
+
 </resources>
