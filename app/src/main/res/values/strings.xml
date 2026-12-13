@@ -70,4 +70,21 @@
     <string name="dialog_hapus_judul">Hapus data</string>
     <string name="dialog_hapus_pesan">Yakin menghapus data ini? Data yang dihapus tidak dapat dikembalikan.</string>
 
+    <!-- ===================== Peran (SRS 2.3) ===================== -->
+    <string name="role_super_admin">Super Admin</string>
+    <string name="role_staff">Staff</string>
+    <string name="role_desainer">Desainer</string>
+
+    <!-- ===================== Navigasi (REQ-AUTH-05) ===================== -->
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_pesanan">Pesanan</string>
+    <string name="nav_katalog">Katalog</string>
+    <string name="nav_bahan">Bahan</string>
+    <string name="nav_lainnya">Lainnya</string>
+    <string name="nav_invoice">Invoice</string>
+    <string name="nav_feedback">Feedback</string>
+    <string name="nav_akun">Akun</string>
+    <string name="nav_laporan">Laporan</string>
+    <string name="nav_profil">Profil</string>
+
 </resources>
