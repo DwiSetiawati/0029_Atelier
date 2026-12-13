@@ -100,4 +100,13 @@
     <string name="login_error_password_wajib">Password wajib diisi</string>
     <string name="login_error_gagal">Email atau password salah</string>
 
+    <!-- ===================== 3.3 Profil & Logout ===================== -->
+    <string name="profil_judul">Profil</string>
+    <string name="profil_nama">Nama</string>
+    <string name="profil_email">Email</string>
+    <string name="profil_peran">Peran</string>
+    <string name="profil_logout">Logout</string>
+    <string name="dialog_logout_judul">Logout</string>
+    <string name="dialog_logout_pesan">Yakin ingin keluar dari aplikasi?</string>
+
 </resources>
