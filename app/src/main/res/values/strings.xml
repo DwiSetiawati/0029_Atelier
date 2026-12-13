@@ -109,4 +109,29 @@
     <string name="dialog_logout_judul">Logout</string>
     <string name="dialog_logout_pesan">Yakin ingin keluar dari aplikasi?</string>
 
+    <!-- ===================== 3.4 Registrasi & Manajemen Akun ===================== -->
+    <string name="akun_judul">Akun</string>
+    <string name="akun_tambah">Tambah (Register)</string>
+    <string name="akun_form_tambah">Registrasi Akun</string>
+    <string name="akun_form_ubah">Ubah Akun</string>
+    <string name="akun_nama">Nama</string>
+    <string name="akun_email">Email</string>
+    <string name="akun_password">Password</string>
+    <string name="akun_password_baru">Password baru</string>
+    <string name="akun_password_hint_ubah">Kosongkan jika tidak ingin mengganti password</string>
+    <string name="akun_peran">Peran</string>
+    <string name="akun_cari_hint">Cari nama atau email</string>
+    <string name="akun_filter_peran">Filter peran</string>
+    <string name="akun_anda">(Anda)</string>
+    <string name="akun_error_nama_wajib">Nama wajib diisi</string>
+    <string name="akun_error_email_wajib">Email wajib diisi</string>
+    <string name="akun_error_email_format">Format email tidak valid</string>
+    <string name="akun_error_password_wajib">Password wajib diisi</string>
+    <string name="akun_error_password_min">Password minimal 8 karakter</string>
+    <string name="akun_error_peran_wajib">Peran wajib dipilih</string>
+    <string name="akun_error_email_terdaftar">Email sudah terdaftar</string>
+    <string name="akun_error_peran_sendiri">Peran akun sendiri tidak dapat diubah</string>
+    <string name="akun_error_hapus">Gagal: akun tidak dapat dihapus</string>
+    <string name="akun_msg_terdaftar">Akun terdaftar</string>
+
 </resources>
