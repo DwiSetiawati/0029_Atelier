@@ -148,4 +148,11 @@
     <string name="beranda_pesanan_urut_tenggat">Pesanan Aktif (Tenggat Terdekat)</string>
     <string name="beranda_tidak_ada_stok_menipis">Semua stok bahan aman</string>
 
+    <!-- ===================== Tahap progres (SRS 3.8) ===================== -->
+    <string name="tahap_desain">Desain</string>
+    <string name="tahap_potong_kain">Potong Kain</string>
+    <string name="tahap_jahit">Jahit</string>
+    <string name="tahap_fitting">Fitting</string>
+    <string name="tahap_selesai">Selesai</string>
+
 </resources>
