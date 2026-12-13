@@ -155,4 +155,63 @@
     <string name="tahap_fitting">Fitting</string>
     <string name="tahap_selesai">Selesai</string>
 
+    <!-- ===================== 3.6 Pesanan ===================== -->
+    <string name="pesanan_judul">Pesanan</string>
+    <string name="pesanan_detail">Detail Pesanan</string>
+    <string name="pesanan_form_tambah">Tambah Pesanan</string>
+    <string name="pesanan_form_ubah">Ubah Pesanan</string>
+    <string name="pesanan_cari_hint">Cari kode pesanan, nama, atau nomor HP klien</string>
+    <string name="pesanan_filter_tahap">Filter tahap</string>
+
+    <string name="pesanan_seksi_klien">Data Klien</string>
+    <string name="pesanan_seksi_ukuran">Ukuran Badan (cm)</string>
+    <string name="pesanan_seksi_pesanan">Data Pesanan</string>
+    <string name="pesanan_seksi_pembayaran">Harga dan Pembayaran</string>
+    <string name="pesanan_seksi_riwayat_ukuran">Riwayat Ukuran Badan Klien</string>
+    <string name="pesanan_seksi_riwayat_progres">Riwayat Progres</string>
+
+    <string name="pesanan_kode">Kode Pesanan</string>
+    <string name="pesanan_nama_klien">Nama klien</string>
+    <string name="pesanan_no_hp_klien">Nomor HP klien</string>
+    <string name="pesanan_alamat_klien">Alamat klien</string>
+    <string name="pesanan_lingkar_dada">Lingkar dada</string>
+    <string name="pesanan_lingkar_pinggang">Lingkar pinggang</string>
+    <string name="pesanan_lingkar_pinggul">Lingkar pinggul</string>
+    <string name="pesanan_panjang_lengan">Panjang lengan</string>
+    <string name="pesanan_panjang_baju">Panjang baju</string>
+    <string name="pesanan_desain">Desain</string>
+    <string name="pesanan_bahan">Bahan</string>
+    <string name="pesanan_jumlah_bahan">Jumlah bahan (meter)</string>
+    <string name="pesanan_staff_pj">Staff penanggung jawab</string>
+    <string name="pesanan_tanggal_pesan">Tanggal pesan</string>
+    <string name="pesanan_tenggat">Tenggat</string>
+    <string name="pesanan_harga_total">Harga total</string>
+    <string name="pesanan_harga_total_hint">Terisi otomatis dari harga desain + (harga bahan × jumlah bahan)</string>
+    <string name="pesanan_dp">DP (uang muka)</string>
+    <string name="pesanan_sisa_bayar">Sisa bayar</string>
+    <string name="pesanan_foto_referensi">Foto referensi</string>
+    <string name="pesanan_catatan">Catatan</string>
+    <string name="pesanan_tahap">Tahap</string>
+    <string name="pesanan_stok_tersedia">Stok tersedia: %1$s m</string>
+    <string name="pesanan_ukuran_terisi_otomatis">Ukuran badan diisi dari pesanan terakhir klien ini</string>
+
+    <string name="pesanan_error_nama_klien_wajib">Nama klien wajib diisi</string>
+    <string name="pesanan_error_no_hp_wajib">Nomor HP klien wajib diisi</string>
+    <string name="pesanan_error_no_hp_format">Nomor HP harus 10–15 digit angka</string>
+    <string name="pesanan_error_ukuran">Ukuran harus lebih dari 0 cm</string>
+    <string name="pesanan_error_desain_wajib">Desain wajib dipilih</string>
+    <string name="pesanan_error_bahan_wajib">Bahan wajib dipilih</string>
+    <string name="pesanan_error_jumlah_bahan">Jumlah bahan harus lebih dari 0</string>
+    <string name="pesanan_error_staff_wajib">Staff penanggung jawab wajib dipilih</string>
+    <string name="pesanan_error_tanggal_pesan_wajib">Tanggal pesan wajib diisi</string>
+    <string name="pesanan_error_tenggat_wajib">Tenggat wajib diisi</string>
+    <string name="pesanan_error_tenggat">Tenggat tidak boleh sebelum tanggal pesan</string>
+    <string name="pesanan_error_harga_total">Harga total harus lebih dari 0</string>
+    <string name="pesanan_error_dp_negatif">DP tidak boleh kurang dari 0</string>
+    <string name="pesanan_error_dp_lebih">DP tidak boleh lebih dari harga total</string>
+    <string name="pesanan_error_stok">Stok bahan tidak mencukupi</string>
+    <string name="pesanan_error_hapus">Gagal: pesanan tidak dapat dihapus</string>
+    <string name="pesanan_msg_tersimpan">Pesanan tersimpan</string>
+    <string name="pesanan_msg_diperbarui">Pesanan diperbarui</string>
+
 </resources>
