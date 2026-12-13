@@ -223,4 +223,27 @@
     <string name="progres_msg_diperbarui">Progres diperbarui</string>
     <string name="progres_sudah_selesai">Pesanan sudah selesai</string>
 
+    <!-- ===================== 3.9 Feedback ===================== -->
+    <string name="feedback_judul">Feedback</string>
+    <string name="feedback_tambah">Tambah Feedback</string>
+    <string name="feedback_form_tambah">Tambah Feedback</string>
+    <string name="feedback_form_ubah">Ubah Feedback</string>
+    <string name="feedback_jenis">Jenis</string>
+    <string name="feedback_isi">Isi feedback</string>
+    <string name="feedback_penulis">Penulis</string>
+    <string name="feedback_waktu">Waktu</string>
+    <string name="feedback_cari_hint">Cari kode pesanan atau isi feedback</string>
+    <string name="feedback_filter_jenis">Filter jenis</string>
+    <string name="feedback_jenis_kendala">Kendala</string>
+    <string name="feedback_jenis_pertanyaan">Pertanyaan</string>
+    <string name="feedback_jenis_informasi">Informasi</string>
+    <string name="feedback_counter">%1$d/500</string>
+    <string name="feedback_error_jenis_wajib">Jenis feedback wajib dipilih</string>
+    <string name="feedback_error_isi_wajib">Isi feedback wajib diisi</string>
+    <string name="feedback_error_isi_max">Isi feedback maksimal 500 karakter</string>
+    <string name="feedback_error_hapus">Gagal: bukan penulis feedback</string>
+    <string name="feedback_msg_tersimpan">Feedback tersimpan</string>
+    <string name="feedback_msg_diperbarui">Feedback diperbarui</string>
+    <string name="feedback_kosong">Belum ada feedback</string>
+
 </resources>
