@@ -311,6 +311,7 @@
     <string name="invoice_total">Total</string>
     <string name="invoice_dp">DP</string>
     <string name="invoice_sisa_bayar">Sisa bayar</string>
+    <string name="invoice_sisa_dibayar">%1$s ✓ Dibayar</string>
     <string name="invoice_status">Status</string>
     <string name="invoice_metode_bayar">Metode bayar</string>
     <string name="invoice_tanggal_lunas">Tanggal lunas</string>
