@@ -1,10 +1,99 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
+    <!--
+        Palet warna Atelier (Material 3).
+        Nuansa butik: plum sebagai warna utama, champagne/emas sebagai aksen,
+        sage sebagai warna ketiga, di atas latar ivory.
+        Nilai yang sama nanti dipakai di ui/theme/Color.kt untuk ColorScheme Compose.
+    -->
+
+    <!-- ===== Light scheme ===== -->
+    <color name="atelier_primary">#FF7A3E5C</color>
+    <color name="atelier_on_primary">#FFFFFFFF</color>
+    <color name="atelier_primary_container">#FFFFD8E8</color>
+    <color name="atelier_on_primary_container">#FF3A0B24</color>
+
+    <color name="atelier_secondary">#FF8A6A3A</color>
+    <color name="atelier_on_secondary">#FFFFFFFF</color>
+    <color name="atelier_secondary_container">#FFFFE0B8</color>
+    <color name="atelier_on_secondary_container">#FF2D1A00</color>
+
+    <color name="atelier_tertiary">#FF4F6B58</color>
+    <color name="atelier_on_tertiary">#FFFFFFFF</color>
+    <color name="atelier_tertiary_container">#FFD1EBD8</color>
+    <color name="atelier_on_tertiary_container">#FF0C2016</color>
+
+    <color name="atelier_error">#FFBA1A1A</color>
+    <color name="atelier_on_error">#FFFFFFFF</color>
+    <color name="atelier_error_container">#FFFFDAD6</color>
+    <color name="atelier_on_error_container">#FF410002</color>
+
+    <color name="atelier_background">#FFFFF8F6</color>
+    <color name="atelier_on_background">#FF221A1D</color>
+    <color name="atelier_surface">#FFFFF8F6</color>
+    <color name="atelier_on_surface">#FF221A1D</color>
+    <color name="atelier_surface_variant">#FFF2DDE3</color>
+    <color name="atelier_on_surface_variant">#FF514347</color>
+    <color name="atelier_outline">#FF837377</color>
+    <color name="atelier_outline_variant">#FFD5C2C7</color>
+
+    <!-- ===== Dark scheme ===== -->
+    <color name="atelier_primary_dark">#FFF0B3CE</color>
+    <color name="atelier_on_primary_dark">#FF52203A</color>
+    <color name="atelier_primary_container_dark">#FF6B3350</color>
+    <color name="atelier_on_primary_container_dark">#FFFFD8E8</color>
+
+    <color name="atelier_secondary_dark">#FFE3C08D</color>
+    <color name="atelier_on_secondary_dark">#FF432C05</color>
+    <color name="atelier_secondary_container_dark">#FF5D421A</color>
+    <color name="atelier_on_secondary_container_dark">#FFFFE0B8</color>
+
+    <color name="atelier_tertiary_dark">#FFB5CFBC</color>
+    <color name="atelier_on_tertiary_dark">#FF21352A</color>
+    <color name="atelier_tertiary_container_dark">#FF374C3F</color>
+    <color name="atelier_on_tertiary_container_dark">#FFD1EBD8</color>
+
+    <color name="atelier_error_dark">#FFFFB4AB</color>
+    <color name="atelier_on_error_dark">#FF690005</color>
+    <color name="atelier_error_container_dark">#FF93000A</color>
+    <color name="atelier_on_error_container_dark">#FFFFDAD6</color>
+
+    <color name="atelier_background_dark">#FF191114</color>
+    <color name="atelier_on_background_dark">#FFEFDFE3</color>
+    <color name="atelier_surface_dark">#FF191114</color>
+    <color name="atelier_on_surface_dark">#FFEFDFE3</color>
+    <color name="atelier_surface_variant_dark">#FF514347</color>
+    <color name="atelier_on_surface_variant_dark">#FFD5C2C7</color>
+    <color name="atelier_outline_dark">#FF9E8C91</color>
+    <color name="atelier_outline_variant_dark">#FF514347</color>
+
+    <!-- ===== Warna status (badge / chip) ===== -->
+    <!-- Tahap progres pesanan (SRS 3.8) -->
+    <color name="tahap_desain">#FF7E57C2</color>
+    <color name="tahap_potong_kain">#FF1E88E5</color>
+    <color name="tahap_jahit">#FFF4A100</color>
+    <color name="tahap_fitting">#FF00897B</color>
+    <color name="tahap_selesai">#FF2E7D32</color>
+
+    <!-- Status invoice (SRS 3.13) -->
+    <color name="status_lunas">#FF2E7D32</color>
+    <color name="status_belum_lunas">#FFE65100</color>
+
+    <!-- Jenis feedback (SRS 3.9) -->
+    <color name="feedback_kendala">#FFC62828</color>
+    <color name="feedback_pertanyaan">#FF1565C0</color>
+    <color name="feedback_informasi">#FF2E7D32</color>
+
+    <!-- Riwayat penggunaan bahan (SRS 3.12) -->
+    <color name="riwayat_pemakaian">#FFC62828</color>
+    <color name="riwayat_pengembalian">#FF2E7D32</color>
+
+    <!-- Penanda stok bahan < 5 meter (REQ-BHN-02) -->
+    <color name="stok_menipis">#FFE65100</color>
+    <color name="stok_menipis_container">#FFFFE0CC</color>
+
+    <!-- Netral -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
 </resources>
