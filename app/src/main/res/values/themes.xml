@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
-    <style name="Theme.Atelier" parent="android:Theme.Material.Light.NoActionBar" />
+    <!--
+        Tema window Activity. Tampilan utama memakai MaterialTheme di Compose
+        (ui/theme/Theme.kt); tema ini hanya mengatur latar window agar tidak
+        berkedip putih saat aplikasi dibuka.
+    -->
+    <style name="Theme.Atelier" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/atelier_background</item>
+        <item name="android:colorPrimary">@color/atelier_primary</item>
+        <item name="android:colorAccent">@color/atelier_secondary</item>
+    </style>
 </resources>
