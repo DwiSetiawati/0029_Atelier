@@ -167,13 +167,17 @@ app/src/main/java/com/example/atelier/
 |---|---|---|---|
 | ![Login](docs/screenshots/login.png) | ![Beranda](docs/screenshots/beranda.png) | ![Pesanan](docs/screenshots/pesanan.png) | ![Detail Pesanan](docs/screenshots/detail_pesanan.png) |
 
-| Katalog | Bahan | Invoice | Laporan |
+| Katalog | Detail Desain | Bahan | Detail Bahan |
 |---|---|---|---|
-| ![Katalog](docs/screenshots/katalog.png) | ![Bahan](docs/screenshots/bahan.png) | ![Invoice](docs/screenshots/invoice.png) | ![Laporan](docs/screenshots/laporan.png) |
+| ![Katalog](docs/screenshots/katalog.png) | ![Detail Desain](docs/screenshots/detail_desain.png) | ![Bahan](docs/screenshots/bahan.png) | ![Detail Bahan](docs/screenshots/detail_bahan.png) |
 
-| Detail Desain | Detail Bahan | Feedback | Akun |
+| Invoice | Detail Invoice | Laporan | Feedback |
 |---|---|---|---|
-| ![Detail Desain](docs/screenshots/detail_desain.png) | ![Detail Bahan](docs/screenshots/detail_bahan.png) | ![Feedback](docs/screenshots/feedback.png) | ![Akun](docs/screenshots/akun.png) |
+| ![Invoice](docs/screenshots/invoice.png) | ![Detail Invoice](docs/screenshots/detail_invoice.png) | ![Laporan](docs/screenshots/laporan.png) | ![Feedback](docs/screenshots/feedback.png) |
+
+| Akun |
+|---|
+| ![Akun](docs/screenshots/akun.png) |
 
 ---
 
