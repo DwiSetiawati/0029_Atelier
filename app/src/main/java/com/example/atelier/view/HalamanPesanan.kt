@@ -33,6 +33,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.atelier.R
@@ -160,7 +161,7 @@ fun ItemPesanan(pesanan: DataPesanan, onClick: () -> Unit, modifier: Modifier = 
         modifier = modifier,
         leading = { AvatarInisial(nama = pesanan.namaKlien) },
         trailing = { BadgeTahap(tahap) },
-        bawah = { InfoTenggat(deadline = pesanan.deadline, selesai = tahap == Tahap.SELESAI) }
+        bawah = { InfoTenggat(deadline = pesanan.deadline, selesai = tahap == Tahap.SELESAI, denganLabel = false) }
     )
 }
 
@@ -168,9 +169,10 @@ fun ItemPesanan(pesanan: DataPesanan, onClick: () -> Unit, modifier: Modifier = 
  * Tenggat beserta sisa hari. Teks berwarna oranye jika tenggat <= 3 hari dan
  * merah jika sudah lewat, agar pesanan mendesak mudah dikenali.
  * "terang" = true membuat teks putih (untuk di dalam header gradien).
+ * "denganLabel" = false menghilangkan kata "Tenggat" agar muat satu baris di daftar.
  */
 @Composable
-fun InfoTenggat(deadline: String, selesai: Boolean, modifier: Modifier = Modifier, terang: Boolean = false) {
+fun InfoTenggat(deadline: String, selesai: Boolean, modifier: Modifier = Modifier, terang: Boolean = false, denganLabel: Boolean = true) {
     val sisa = sisaHari(deadline)
     val normal = if (terang) Color.White else MaterialTheme.colorScheme.onSurfaceVariant
     val warna: Color = when {
@@ -187,10 +189,13 @@ fun InfoTenggat(deadline: String, selesai: Boolean, modifier: Modifier = Modifie
     }
     Row(modifier = modifier, verticalAlignment = Alignment.CenterVertically) {
         Icon(Icons.Outlined.Event, contentDescription = null, tint = warna, modifier = Modifier.size(14.dp))
+        val label = if (denganLabel) "${stringResource(R.string.pesanan_tenggat)} " else ""
         Text(
-            "${stringResource(R.string.pesanan_tenggat)} ${formatTanggal(deadline)}$keterangan",
+            "$label${formatTanggal(deadline)}$keterangan",
             style = MaterialTheme.typography.bodySmall,
             color = warna,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
             modifier = Modifier.padding(start = 4.dp)
         )
     }
