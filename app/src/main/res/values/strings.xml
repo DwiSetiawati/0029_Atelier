@@ -58,6 +58,7 @@
     <string name="error_tidak_berwenang">Sesi berakhir, silakan login kembali</string>
     <string name="error_akses_ditolak">Anda tidak memiliki akses ke fitur ini</string>
     <string name="error_file_gagal_disimpan">Gagal menyimpan file</string>
+    <string name="error_tidak_ada_aplikasi">Tidak ada aplikasi untuk membuka file ini</string>
 
     <!-- Validasi umum -->
     <string name="error_field_wajib">%1$s wajib diisi</string>
@@ -342,6 +343,20 @@
     <string name="laporan_data_kosong">Tidak ada invoice lunas pada bulan ini</string>
     <string name="laporan_file_kosong">Belum ada file laporan yang diekspor</string>
     <string name="laporan_pendapatan_nol">Rp0</string>
+
+    <!-- ===================== Tampilan (UI) tambahan ===================== -->
+    <string name="sapaan_pagi">Selamat pagi</string>
+    <string name="sapaan_siang">Selamat siang</string>
+    <string name="sapaan_sore">Selamat sore</string>
+    <string name="sapaan_malam">Selamat malam</string>
+    <string name="pesanan_progres">Progres Produksi</string>
+    <string name="laporan_grafik">Pendapatan per tanggal</string>
+    <string name="laporan_rata_rata">Rata-rata per invoice</string>
+    <string name="laporan_subjudul">Invoice lunas per bulan</string>
+    <string name="profil_subjudul">Informasi akun Anda</string>
+    <string name="feedback_subjudul">Catatan pengerjaan pesanan</string>
+    <string name="akun_subjudul">Registrasi dan manajemen akun</string>
+    <string name="invoice_subjudul">Tagihan dan status pembayaran</string>
 
     <!-- ===================== Content description (aksesibilitas) ===================== -->
     <string name="cd_logo">Logo Atelier</string>
