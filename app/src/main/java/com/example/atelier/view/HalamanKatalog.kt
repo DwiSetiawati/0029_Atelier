@@ -2,10 +2,10 @@ package com.example.atelier.view
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.graphics.Color
 import com.example.atelier.ui.theme.AtelierGradien
-import com.example.atelier.view.komponen.BadgeStatus
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -24,6 +24,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -162,8 +163,20 @@ private fun ItemDesain(desain: DataDesain, fileSketsa: File?, onClick: () -> Uni
     KartuPolos(onClick = onClick) {
         Box(modifier = Modifier.fillMaxWidth().height(220.dp)) {
             GambarLokal(model = fileSketsa, contentDescription = stringResource(R.string.cd_foto_sketsa), modifier = Modifier.fillMaxSize())
+            // Badge kategori putih padat agar tetap terbaca di atas foto apa pun warnanya
             KategoriDesain.dari(desain.kategori)?.let {
-                BadgeStatus(stringResource(it.labelRes), Color.White, terang = true, modifier = Modifier.align(Alignment.TopStart).padding(10.dp))
+                Surface(
+                    color = Color.White.copy(alpha = 0.9f),
+                    contentColor = MaterialTheme.colorScheme.primary,
+                    shape = CircleShape,
+                    modifier = Modifier.align(Alignment.TopStart).padding(10.dp)
+                ) {
+                    Text(
+                        stringResource(it.labelRes),
+                        style = MaterialTheme.typography.labelMedium,
+                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                    )
+                }
             }
             Column(
                 modifier = Modifier
