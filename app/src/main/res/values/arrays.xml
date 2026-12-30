@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Label pilihan (dropdown / filter chip). Urutan item sama dengan urutan
+        nilai ENUM di kamus data SRS Lampiran B.4, supaya index bisa dipetakan
+        ke nilai yang dikirim ke API.
+    -->
+
+    <!-- users.role: SUPER_ADMIN, STAFF, DESAINER -->
+    <string-array name="peran">
+        <item>@string/role_super_admin</item>
+        <item>@string/role_staff</item>
+        <item>@string/role_desainer</item>
+    </string-array>
+
+    <!-- pesanan.tahap: DESAIN, POTONG_KAIN, JAHIT, FITTING, SELESAI -->
+    <string-array name="tahap_pesanan">
+        <item>@string/tahap_desain</item>
+        <item>@string/tahap_potong_kain</item>
+        <item>@string/tahap_jahit</item>
+        <item>@string/tahap_fitting</item>
+        <item>@string/tahap_selesai</item>
+    </string-array>
+
+    <!-- desain.kategori: KEBAYA, JAS, GAUN, KEMEJA, LAINNYA -->
+    <string-array name="kategori_desain">
+        <item>@string/desain_kategori_kebaya</item>
+        <item>@string/desain_kategori_jas</item>
+        <item>@string/desain_kategori_gaun</item>
+        <item>@string/desain_kategori_kemeja</item>
+        <item>@string/desain_kategori_lainnya</item>
+    </string-array>
+
+    <!-- feedback.jenis: KENDALA, PERTANYAAN, INFORMASI -->
+    <string-array name="jenis_feedback">
+        <item>@string/feedback_jenis_kendala</item>
+        <item>@string/feedback_jenis_pertanyaan</item>
+        <item>@string/feedback_jenis_informasi</item>
+    </string-array>
+
+    <!-- invoice.status: BELUM_LUNAS, LUNAS -->
+    <string-array name="status_invoice">
+        <item>@string/invoice_status_belum_lunas</item>
+        <item>@string/invoice_status_lunas</item>
+    </string-array>
+
+    <!-- invoice.metode_bayar: TUNAI, TRANSFER -->
+    <string-array name="metode_bayar">
+        <item>@string/invoice_metode_tunai</item>
+        <item>@string/invoice_metode_transfer</item>
+    </string-array>
+
+    <!-- riwayat_bahan.jenis: PEMAKAIAN, PENGEMBALIAN -->
+    <string-array name="jenis_riwayat_bahan">
+        <item>@string/riwayat_bahan_jenis_pemakaian</item>
+        <item>@string/riwayat_bahan_jenis_pengembalian</item>
+    </string-array>
+
+    <string-array name="nama_bulan">
+        <item>Januari</item>
+        <item>Februari</item>
+        <item>Maret</item>
+        <item>April</item>
+        <item>Mei</item>
+        <item>Juni</item>
+        <item>Juli</item>
+        <item>Agustus</item>
+        <item>September</item>
+        <item>Oktober</item>
+        <item>November</item>
+        <item>Desember</item>
+    </string-array>
+</resources>
