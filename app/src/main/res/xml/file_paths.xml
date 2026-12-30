@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Folder internal storage (filesDir) yang boleh dibuka lewat FileProvider -->
+<paths>
+    <files-path name="invoice" path="invoice/" />
+    <files-path name="laporan" path="laporan/" />
+</paths>
