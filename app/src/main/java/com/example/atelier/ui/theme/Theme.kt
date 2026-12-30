@@ -1,58 +1,92 @@
 package com.example.atelier.ui.theme
 
-import android.app.Activity
-import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Shapes
 import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.dynamicDarkColorScheme
-import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
 
-private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80
-)
-
+// Skema warna mode terang (nilai dari Color.kt)
 private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40
-
-    /* Other default colors to override
-    background = Color(0xFFFFFBFE),
-    surface = Color(0xFFFFFBFE),
-    onPrimary = Color.White,
-    onSecondary = Color.White,
-    onTertiary = Color.White,
-    onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
-    */
+    primary = AtelierPrimary,
+    onPrimary = AtelierOnPrimary,
+    primaryContainer = AtelierPrimaryContainer,
+    onPrimaryContainer = AtelierOnPrimaryContainer,
+    secondary = AtelierSecondary,
+    onSecondary = AtelierOnSecondary,
+    secondaryContainer = AtelierSecondaryContainer,
+    onSecondaryContainer = AtelierOnSecondaryContainer,
+    tertiary = AtelierTertiary,
+    onTertiary = AtelierOnTertiary,
+    tertiaryContainer = AtelierTertiaryContainer,
+    onTertiaryContainer = AtelierOnTertiaryContainer,
+    error = AtelierError,
+    onError = AtelierOnError,
+    errorContainer = AtelierErrorContainer,
+    onErrorContainer = AtelierOnErrorContainer,
+    background = AtelierBackground,
+    onBackground = AtelierOnBackground,
+    surface = AtelierSurface,
+    onSurface = AtelierOnSurface,
+    surfaceVariant = AtelierSurfaceVariant,
+    onSurfaceVariant = AtelierOnSurfaceVariant,
+    outline = AtelierOutline,
+    outlineVariant = AtelierOutlineVariant
 )
 
+// Skema warna mode gelap
+private val DarkColorScheme = darkColorScheme(
+    primary = AtelierPrimaryDark,
+    onPrimary = AtelierOnPrimaryDark,
+    primaryContainer = AtelierPrimaryContainerDark,
+    onPrimaryContainer = AtelierOnPrimaryContainerDark,
+    secondary = AtelierSecondaryDark,
+    onSecondary = AtelierOnSecondaryDark,
+    secondaryContainer = AtelierSecondaryContainerDark,
+    onSecondaryContainer = AtelierOnSecondaryContainerDark,
+    tertiary = AtelierTertiaryDark,
+    onTertiary = AtelierOnTertiaryDark,
+    tertiaryContainer = AtelierTertiaryContainerDark,
+    onTertiaryContainer = AtelierOnTertiaryContainerDark,
+    error = AtelierErrorDark,
+    onError = AtelierOnErrorDark,
+    errorContainer = AtelierErrorContainerDark,
+    onErrorContainer = AtelierOnErrorContainerDark,
+    background = AtelierBackgroundDark,
+    onBackground = AtelierOnBackgroundDark,
+    surface = AtelierSurfaceDark,
+    onSurface = AtelierOnSurfaceDark,
+    surfaceVariant = AtelierSurfaceVariantDark,
+    onSurfaceVariant = AtelierOnSurfaceVariantDark,
+    outline = AtelierOutlineDark,
+    outlineVariant = AtelierOutlineVariantDark
+)
+
+// Sudut membulat yang seragam: field 12dp, kartu 20dp, sheet 28dp
+private val AtelierShapes = Shapes(
+    extraSmall = RoundedCornerShape(8.dp),
+    small = RoundedCornerShape(12.dp),
+    medium = RoundedCornerShape(20.dp),
+    large = RoundedCornerShape(28.dp),
+    extraLarge = RoundedCornerShape(32.dp)
+)
+
+/*
+ * Tema Material 3 aplikasi Atelier (SRS 4.1).
+ * Dynamic color tidak dipakai agar identitas warna butik tetap konsisten.
+ */
 @Composable
 fun AtelierTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
     content: @Composable () -> Unit
 ) {
-    val colorScheme = when {
-        dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
-            val context = LocalContext.current
-            if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
-        }
-
-        darkTheme -> DarkColorScheme
-        else -> LightColorScheme
-    }
-
     MaterialTheme(
-        colorScheme = colorScheme,
+        colorScheme = if (darkTheme) DarkColorScheme else LightColorScheme,
         typography = Typography,
+        shapes = AtelierShapes,
         content = content
     )
 }
