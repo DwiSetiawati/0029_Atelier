@@ -278,7 +278,17 @@ private fun StrukInvoice(inv: DataDetailInvoice) {
                 JudulStruk(stringResource(R.string.pesanan_seksi_pembayaran))
                 BarisInfo(stringResource(R.string.invoice_total), formatRupiah(inv.total))
                 BarisInfo(stringResource(R.string.invoice_dp), formatRupiah(inv.dp))
-                BarisInfo(stringResource(R.string.invoice_sisa_bayar), formatRupiah(inv.sisaBayar), tebal = true, warnaNilai = MaterialTheme.colorScheme.primary)
+                // Sisa bayar tetap total - DP (REQ-INV-02). Jika Lunas ditampilkan hijau dengan
+                // keterangan "Dibayar" agar tidak terkesan masih harus ditagih
+                if (lunas) {
+                    BarisInfo(
+                        stringResource(R.string.invoice_sisa_bayar),
+                        stringResource(R.string.invoice_sisa_dibayar, formatRupiah(inv.sisaBayar)),
+                        warnaNilai = warnaStatusInvoice(status)
+                    )
+                } else {
+                    BarisInfo(stringResource(R.string.invoice_sisa_bayar), formatRupiah(inv.sisaBayar), tebal = true, warnaNilai = MaterialTheme.colorScheme.primary)
+                }
                 BarisInfo(
                     stringResource(R.string.invoice_metode_bayar),
                     MetodeBayar.dari(inv.metodeBayar)?.let { stringResource(it.labelRes) } ?: stringResource(R.string.label_strip)
