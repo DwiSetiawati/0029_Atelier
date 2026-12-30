@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ukuran yang dipakai konsisten di seluruh layar (dimensionResource di Compose) -->
+
+    <!-- Spacing -->
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">12dp</dimen>
+    <dimen name="space_lg">16dp</dimen>
+    <dimen name="space_xl">24dp</dimen>
+    <dimen name="space_xxl">32dp</dimen>
+
+    <!-- Padding halaman -->
+    <dimen name="screen_padding">16dp</dimen>
+
+    <!-- Card & sudut -->
+    <dimen name="card_corner">16dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="chip_corner">8dp</dimen>
+    <dimen name="bottom_sheet_corner">28dp</dimen>
+
+    <!-- Gambar -->
+    <dimen name="logo_size">96dp</dimen>
+    <dimen name="avatar_size">72dp</dimen>
+    <dimen name="thumbnail_size">56dp</dimen>
+    <dimen name="katalog_image_height">160dp</dimen>
+    <dimen name="foto_preview_height">200dp</dimen>
+
+    <!-- Grid katalog desain (REQ-DSN-04) -->
+    <dimen name="katalog_grid_min_width">160dp</dimen>
+
+    <!-- Komponen -->
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="icon_sm">18dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_lg">48dp</dimen>
+    <dimen name="stat_card_min_height">96dp</dimen>
+</resources>
